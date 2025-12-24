@@ -1,0 +1,9 @@
+selenium
+ollama
+SpeechRecognition
+pyttsx3
+pyaudio
+webdriver-manager
+requests
+edge-tts
+pygame
